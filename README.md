@@ -29,8 +29,8 @@ I build things end-to-end and actually use them: mobile apps, backends, AI tooli
 
 | Event | Project | Result |
 |---|---|---|
-| HackEPS 2026 (UdL, Lleida) | [Rödinguer](https://devpost.com/software/rodinguer) | **[MLH] Best Use of Solana** |
-| InterHack BCN 2026 | [Ruta Damm](https://devpost.com/software/ruta-damm) | **[MLH] Best Use of MongoDB Atlas** |
+| HackEPS 2026 (UdL, Lleida) | [Rödinguer](https://devpost.com/software/rodinguer) | **Winner** · [MLH] Best Use of Solana |
+| InterHack BCN 2026 | [Ruta Damm](https://devpost.com/software/ruta-damm) | **Winner** · [MLH] Best Use of MongoDB Atlas |
 
 ---
 
@@ -40,15 +40,6 @@ I build things end-to-end and actually use them: mobile apps, backends, AI tooli
 My personal university assistant for iPhone and Mac. It brings deadlines, timetable and grades from the university portals into one app, then adds AI: it summarises every assignment brief, suggests when to start, calculates the grade I still need in each course, and answers questions in a chat that can read and add deadlines. It also has push notifications, a home-screen widget, offline mode and a plug-in module system.
 
 `Flutter` `Dart` `Go` `C# / .NET` `Supabase` `PostgreSQL` `Claude API` · *source private, [see the showcase](https://github.com/jportabellag/multiTarget-showcase)*
-
-<p>
-  <img src="https://raw.githubusercontent.com/jportabellag/multiTarget-showcase/main/screenshots/inicio.png" width="19%" />
-  <img src="https://raw.githubusercontent.com/jportabellag/multiTarget-showcase/main/screenshots/calendario-mes.png" width="19%" />
-  <img src="https://raw.githubusercontent.com/jportabellag/multiTarget-showcase/main/screenshots/entrega-detalle.png" width="19%" />
-  <img src="https://raw.githubusercontent.com/jportabellag/multiTarget-showcase/main/screenshots/notas-como-vas.png" width="19%" />
-  <img src="https://raw.githubusercontent.com/jportabellag/multiTarget-showcase/main/screenshots/chat.png" width="19%" />
-</p>
-
 ### [Rödinguer](https://github.com/IbrA-kml/Rodinguer) · Winner, MLH Best Use of Solana
 AI-powered vehicle inspection built at HackEPS 2026 for the Rodi Motor Services challenge. From one 360° phone video it detects and locates car damage, reads the tyre sidewall and estimates tread depth, rebuilds the car in 3D with Gaussian Splatting, and generates the workshop report. Each inspection is certified on Solana, with its hash recorded on-chain.
 
